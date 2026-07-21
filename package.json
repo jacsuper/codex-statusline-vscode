@@ -182,7 +182,7 @@
     "@types/node": "^20.19.39",
     "@types/vscode": "^1.92.0",
     "@vscode/test-electron": "^2.5.2",
-    "@vscode/vsce": "^3.8.1",
+    "@vscode/vsce": "^3.9.2",
     "typescript": "^5.5.4"
   }
 }
